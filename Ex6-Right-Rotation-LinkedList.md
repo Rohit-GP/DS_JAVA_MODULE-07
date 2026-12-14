@@ -13,11 +13,11 @@ Display the rotated linked list.
 5. Break the circular link by setting the new tail’s next to null, then display the rotated linked list.   
 
 ## Program:
-```
+```java
 /*
 Program to  Right Rotation LinkedList
-Developed by: Sri Yaline R
-RegisterNumber:  212224040325
+Developed by: Rohit GP
+RegisterNumber:  212224220082
 */
 
 import java.util.Scanner;
